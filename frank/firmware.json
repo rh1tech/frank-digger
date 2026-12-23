@@ -16,66 +16,51 @@
     "en": {
       "excerpt": "Digger. The 1983 PC game in its CGA colours.",
       "summary": "Digger. The 1983 PC game in its CGA colours. Runs on boards without PSRAM. Based on Digger Remastered.",
-      "history": "Digger was published by Windmill Software in 1983 for the IBM PC. It was one of the very first games to push the PC's tinny PC speaker and four-color CGA into something the arcade crowd would actually recognise — gold bags, emeralds and underground monsters cribbed straight from Mr. Do! and Dig Dug. Andrew Jenner picked it back up in 1998 with Digger Remastered, an open-source rebuild that fixed timing on modern PCs and added scoreboards, multiplayer and save states.",
+      "history": "Windmill Software wrote it in 1983, one of the first good arcade games for the IBM PC. In 1998 Andrew Jenner rebuilt it as Digger Remastered so that it would run on newer computers.",
       "highlights": [
-        "Andrew Jenner's Digger Remastered, ported to the RP2350.",
-        "Authentic CGA palettes (0/0i/1/1i and 2bpp packed font).",
-        "HDMI 320×240 output via PIO; 4-bit packed framebuffer.",
-        "I2S audio output.",
-        "Runs in 512 KB SRAM without any PSRAM requirement.",
-        "PS/2 keyboard and USB HID keyboard, both active simultaneously."
+        "The original CGA colours.",
+        "Works on boards without PSRAM.",
+        "PS/2 and USB keyboards, both at once if you like."
       ]
     },
     "ru": {
       "excerpt": "Digger. Игра для PC 1983 года в цветах CGA.",
       "summary": "Digger. Игра для PC 1983 года в цветах CGA. Работает и на платах без PSRAM. В основе Digger Remastered.",
-      "history": "Digger был издан Windmill Software в 1983 году для IBM PC. Это одна из первых игр, наглядно использовавших PC-спикер и четырёхцветную графику CGA в аркадном стиле, отсылающем к Mr. Do! и Dig Dug. В 1998 году Эндрю Дженнер выпустил Digger Remastered — открытый ремейк, в котором были исправлены проблемы с таймингами на современных PC и добавлены таблицы рекордов, мультиплеер и сохранения.",
+      "history": "Windmill Software написала её в 1983 году — это одна из первых хороших аркад для IBM PC. В 1998-м Эндрю Дженнер воссоздал её как Digger Remastered, чтобы она шла на новых компьютерах.",
       "highlights": [
-        "Порт Digger Remastered Эндрю Дженнера на RP2350.",
-        "Аутентичные палитры CGA (0/0i/1/1i и 2bpp-шрифт).",
-        "Вывод HDMI 320×240 через PIO; 4-битный упакованный кадровый буфер.",
-        "Вывод звука по I2S.",
-        "Работает в 512 КБ SRAM без требования PSRAM.",
-        "Одновременная поддержка PS/2- и USB HID-клавиатур."
+        "Те самые цвета CGA.",
+        "Работает на платах без PSRAM.",
+        "Клавиатуры PS/2 и USB, можно обе сразу."
       ]
     },
     "uk": {
       "excerpt": "Digger. Гра для PC 1983 року в кольорах CGA.",
       "summary": "Digger. Гра для PC 1983 року в кольорах CGA. Працює й на платах без PSRAM. В основі Digger Remastered.",
-      "history": "Digger було видано Windmill Software 1983 року для IBM PC. Це одна з перших ігор, що наочно використовували PC-спікер та чотириколірну графіку CGA в аркадному стилі, який відсилає до Mr. Do! та Dig Dug. 1998 року Ендрю Дженнер випустив Digger Remastered — відкритий ремейк, у якому було виправлено проблеми з таймінгами на сучасних PC і додано таблиці рекордів, мультиплеєр та збереження.",
+      "history": "Windmill Software написала її 1983 року — це одна з перших добрих аркад для IBM PC. 1998-го Ендрю Дженнер відтворив її як Digger Remastered, щоб вона йшла на нових комп’ютерах.",
       "highlights": [
-        "Порт Digger Remastered Ендрю Дженнера на RP2350.",
-        "Автентичні палітри CGA (0/0i/1/1i та 2bpp-шрифт).",
-        "Виведення HDMI 320×240 через PIO; 4-бітний упакований кадровий буфер.",
-        "Виведення звуку по I2S.",
-        "Працює в 512 КБ SRAM без вимоги PSRAM.",
-        "Одночасна підтримка PS/2- та USB HID-клавіатур."
+        "Ті самі кольори CGA.",
+        "Працює на платах без PSRAM.",
+        "Клавіатури PS/2 і USB, можна обидві одразу."
       ]
     },
     "be": {
       "excerpt": "Digger. Гульня для PC 1983 года ў колерах CGA.",
       "summary": "Digger. Гульня для PC 1983 года ў колерах CGA. Працуе і на платах без PSRAM. У аснове Digger Remastered.",
-      "history": "Digger быў выдадзены Windmill Software у 1983 годзе для IBM PC. Гэта адна з першых гульняў, што наглядна выкарыстоўвалі PC-спікер і чатырохкаляровую графіку CGA у аркаднам стылі, які адсылае да Mr. Do! і Dig Dug. У 1998 годзе Эндру Джэнэр выпусціў Digger Remastered — адкрыты рымэйк, у якім былі выпраўлены праблемы з таймінгамі на сучасных PC і дададзены табліцы рэкордаў, мультыплэер і захаванні.",
+      "history": "Windmill Software напісала яе ў 1983 годзе — гэта адна з першых добрых аркад для IBM PC. У 1998-м Эндру Джэнер узнавіў яе як Digger Remastered, каб яна ішла на новых камп’ютарах.",
       "highlights": [
-        "Порт Digger Remastered Эндру Джэнэра на RP2350.",
-        "Аўтэнтычныя палітры CGA (0/0i/1/1i і 2bpp-шрыфт).",
-        "Вывад HDMI 320×240 праз PIO; 4-бітны спакаваны кадравы буфер.",
-        "Вывад гуку па I2S.",
-        "Працуе ў 512 КБ SRAM без патрабавання PSRAM.",
-        "Адначасная падтрымка PS/2- і USB HID-клавіятур."
+        "Тыя самыя колеры CGA.",
+        "Працуе на платах без PSRAM.",
+        "Клавіятуры PS/2 і USB, можна абедзве адразу."
       ]
     },
     "de": {
       "excerpt": "Digger. Das PC-Spiel von 1983 in seinen CGA-Farben.",
       "summary": "Digger. Das PC-Spiel von 1983 in seinen CGA-Farben. Läuft auch auf Platinen ohne PSRAM. Basiert auf Digger Remastered.",
-      "history": "Digger erschien 1983 bei Windmill Software für den IBM PC. Es war eines der ersten Spiele, das den dünnen PC-Speaker und die vierfarbige CGA-Grafik in etwas verwandelte, das auch das Arcade-Publikum wiedererkannte — Goldsäcke, Smaragde und unterirdische Monster, direkt bei Mr. Do! und Dig Dug abgeschaut. Andrew Jenner griff 1998 mit Digger Remastered wieder zu, einem quelloffenen Rebuild, das das Timing auf modernen PCs reparierte und Bestenlisten, Mehrspieler und Speicherstände ergänzte.",
+      "history": "Windmill Software schrieb es 1983, eines der ersten guten Arcade-Spiele für den IBM PC. 1998 baute Andrew Jenner es als Digger Remastered nach, damit es auf neueren Rechnern läuft.",
       "highlights": [
-        "Andrew Jenners Digger Remastered, auf den RP2350 portiert.",
-        "Authentische CGA-Paletten (0/0i/1/1i und 2-bpp-Pack-Font).",
-        "HDMI-Ausgabe in 320×240 über PIO; 4-Bit-gepackter Framebuffer.",
-        "I2S-Audio.",
-        "Läuft in 512 KB SRAM ohne PSRAM-Anforderung.",
-        "PS/2-Tastatur und USB-HID-Tastatur gleichzeitig aktiv."
+        "Die originalen CGA-Farben.",
+        "Läuft auch auf Platinen ohne PSRAM.",
+        "Tastaturen über PS/2 und USB, auf Wunsch beide zugleich."
       ]
     }
   },
