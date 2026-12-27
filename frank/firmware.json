@@ -76,10 +76,10 @@
       "controls": "PS/2 or USB keyboard. Arrows: move, F1: fire/start, Space: pause, F7: music, F9: sound.",
       "cover": "cover.png",
       "coverCredit": {
-        "source": "[File:Digger_video_game_cover.jpg](https://en.wikipedia.org/wiki/File:Digger_video_game_cover.jpg)",
-        "author": "Windmill Software",
-        "licence": "box art, copyright Windmill Software, used for identification",
-        "notes": "1983 IBM PC box front, 250x385; image mode"
+        "source": "`frank-digger/frank/screens/screenshot2.png`",
+        "author": "Mikhail Matveev",
+        "licence": "the picture in it: the game's or system's owners, used for identification",
+        "notes": "the firmware's own screen; screenshot mode"
       }
     }
   ]
