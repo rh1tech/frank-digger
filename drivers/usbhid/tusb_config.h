@@ -62,7 +62,7 @@ extern "C" {
 //--------------------------------------------------------------------
 
 // Size of buffer for receiving and sending control requests
-#define CFG_TUH_ENUMERATION_BUFSIZE 256
+#define CFG_TUH_ENUMERATION_BUFSIZE 1024
 
 // Max number of devices (hub counts as 1, then each device behind hub)
 // Need at least: 1 hub + 2 HID devices = 3, use 5 for safety
