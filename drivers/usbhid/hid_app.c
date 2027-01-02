@@ -7,7 +7,6 @@
  */
 
 #include "tusb.h"
-extern void hcd_rp2040_in_listen(void);   /* drivers/tinyusb */
 #include "usbhid.h"
 #include <stdio.h>
 #include <string.h>
@@ -276,7 +275,6 @@ void usbhid_init(void) {
 void usbhid_task(void) {
     // Process USB events
     tuh_task();
-    hcd_rp2040_in_listen();   /* a device muted by a lost ACK is heard again */
 }
 
 int usbhid_keyboard_connected(void) {
